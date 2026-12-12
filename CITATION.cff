@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the paper in preparation."
+title: "Missing Curb Ramps: A Multi-Source Framework (Glenfair Pilot, Portland, OR)"
+abstract: >-
+  A multi-source framework that derives where curb ramps are required under ADA and PROWAG
+  from the street, sidewalk and crossing network, then compares those positions against
+  municipal records and computer vision detection to identify missing ramps.
+authors:
+  - family-names: Chen
+    given-names: Yu
+  - family-names: Zhou
+    given-names: Yuye
+    affiliation: "University of California, Berkeley"
+license: MIT
+type: software
+preferred-citation:
+  type: unpublished
+  title: >-
+    Required Versus Detected: A Multi-Source Framework for Mapping Missing Curb Ramps
+    and Prioritizing Barrier Removal at Neighborhood Scale
+  authors:
+    - family-names: Chen
+      given-names: Yu
+    - family-names: Zhou
+      given-names: Yuye
+      affiliation: "University of California, Berkeley"
+  year: 2027
+  notes: "In preparation. Abstract under review, CELA 2027."
