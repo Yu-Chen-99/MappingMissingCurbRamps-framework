@@ -1,12 +1,14 @@
 # Missing Curb Ramps: A Multi-Source Framework (Glenfair Pilot, Portland, OR)
 
-A framework for finding curb ramps that are **missing**, not just the ones that exist. It derives where ramps
-**should** be from the street, sidewalk and crossing network together with accessibility rules, then compares
-that with where ramps **are**, using municipal records, computer vision and street-level review.
+A **multi-source** framework for finding curb ramps that are **missing**, not just the ones that exist. It derives
+where ramps **should** be from the street, sidewalk and crossing network together with accessibility rules, then
+compares that with where ramps **are**, using municipal records, computer vision and street-level review. No single
+dataset is treated as ground truth: every step reconciles several, and the disagreements between them are where the
+work happens.
 
 > **Status:** Method release, December 2026. Neighborhood-scale pilot complete; city-scale work in progress.
-> Analysis outputs and results are held pending publication. A CELA 2027 abstract based on this work is under review,
-> and a full paper is in preparation.
+> Analysis outputs and results are held pending publication. An abstract based on this work has been accepted for
+> poster presentation at CELA 2027 (Denver, March 17–20, 2027); the full paper is in preparation.
 
 ---
 
